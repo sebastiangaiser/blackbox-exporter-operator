@@ -1,5 +1,14 @@
 # Changelog
 
+## [v0.3.1](https://github.com/sebastiangaiser/blackbox-exporter-operator/releases/tag/v0.3.1)
+
+[Compare to previous version](https://github.com/sebastiangaiser/blackbox-exporter-operator/compare/v0.3.0...v0.3.1)
+
+### Bug Fixes
+
+- **deps**: update k8s.io/utils digest to 229abab (#101) ([e33da6f](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/e33da6f2bd923fca8251db874a8efa53d458cfa2))
+- **deps**: update module github.com/prometheus/blackbox_exporter to v0.30.0 (#104) ([512ada8](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/512ada8ea867d237d103282316930a87b9b4b4f6))
+
 ## [v0.3.0](https://github.com/sebastiangaiser/blackbox-exporter-operator/releases/tag/v0.3.0)
 
 [Compare to previous version](https://github.com/sebastiangaiser/blackbox-exporter-operator/compare/v0.2.1...v0.3.0)
