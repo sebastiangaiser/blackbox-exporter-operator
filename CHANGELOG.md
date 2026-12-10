@@ -1,5 +1,16 @@
 # Changelog
 
+## [v0.3.2](https://github.com/sebastiangaiser/blackbox-exporter-operator/releases/tag/v0.3.2)
+
+[Compare to previous version](https://github.com/sebastiangaiser/blackbox-exporter-operator/compare/v0.3.1...v0.3.2)
+
+### Bug Fixes
+
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.36.0 (#106) ([a7e5208](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/a7e52082ff54167ab675035ed778a5dac95e8a31))
+- **deps**: update module github.com/onsi/gomega to v1.45.0 (#108) ([a188d3d](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/a188d3dce88e0dcc1376abbb9d9d05ae3b0d320d))
+- **deps**: update kubernetes deps to v0.37.4 (#109) ([f6f2253](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/f6f2253aa1aa74b92df6330a7d4875aacf59e95b))
+- **deps**: update k8s.io/utils digest to 0fdc4ec (#111) ([903db52](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/903db52e3e26cef570e564934ab0cb5263163bfb))
+
 ## [v0.3.1](https://github.com/sebastiangaiser/blackbox-exporter-operator/releases/tag/v0.3.1)
 
 [Compare to previous version](https://github.com/sebastiangaiser/blackbox-exporter-operator/compare/v0.3.0...v0.3.1)
