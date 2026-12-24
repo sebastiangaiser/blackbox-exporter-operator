@@ -7,7 +7,7 @@ require (
 	github.com/onsi/gomega v1.47.3
 	github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring v0.95.2
 	github.com/prometheus/blackbox_exporter v0.30.0
-	github.com/prometheus/common v0.74.0
+	github.com/prometheus/common v0.75.0
 	go.yaml.in/yaml/v4 v4.0.0
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
@@ -50,7 +50,7 @@ require (
 	github.com/go-openapi/swag/typeutils v0.27.3 // indirect
 	github.com/go-openapi/swag/yamlutils v0.27.3 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
-	github.com/golang-jwt/jwt/v5 v5.3.1 // indirect
+	github.com/golang-jwt/jwt/v5 v5.4.0 // indirect
 	github.com/google/cel-go v0.30.0 // indirect
 	github.com/google/gnostic-models v0.7.1 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
