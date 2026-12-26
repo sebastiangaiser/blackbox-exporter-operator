@@ -1,5 +1,32 @@
 # Changelog
 
+## [v0.3.2](https://github.com/sebastiangaiser/blackbox-exporter-operator/releases/tag/v0.3.2)
+
+[Compare to previous version](https://github.com/sebastiangaiser/blackbox-exporter-operator/compare/v0.3.1...v0.3.2)
+
+### Bug Fixes
+
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.36.0 (#106) ([a7e5208](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/a7e52082ff54167ab675035ed778a5dac95e8a31))
+- **deps**: update module github.com/onsi/gomega to v1.45.0 (#108) ([a188d3d](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/a188d3dce88e0dcc1376abbb9d9d05ae3b0d320d))
+- **deps**: update kubernetes deps to v0.37.4 (#109) ([f6f2253](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/f6f2253aa1aa74b92df6330a7d4875aacf59e95b))
+- **deps**: update k8s.io/utils digest to 0fdc4ec (#111) ([903db52](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/903db52e3e26cef570e564934ab0cb5263163bfb))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.37.0 (#112) ([175018e](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/175018e3daa8572d6c100a7637d5bc63eaedc274))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.38.0 (#115) ([37438f5](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/37438f5aa98e7efdeaf88b808b8434f7813947d1))
+- **deps**: update module github.com/onsi/gomega to v1.45.1 (#114) ([746c6b0](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/746c6b0999fbfde83e9ee186e00f9503c10752d4))
+- **deps**: update module github.com/onsi/gomega to v1.46.0 (#117) ([f8c398f](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/f8c398f2df82d2b4b3a0ae121bc19e97e2cbc411))
+- **deps**: update module github.com/onsi/gomega to v1.47.0 (#120) ([6078c94](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/6078c946f7995ebdba0d3c267c6061e8daebb9ac))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.39.0 (#119) ([239befd](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/239befd8d8fb91c0ba4aa877063e038ca8ea87b6))
+- **deps**: update module github.com/onsi/gomega to v1.47.1 (#123) ([2babeb5](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/2babeb589b179dad852a56253d2181ab3914383a))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.39.1 (#122) ([17ac0cf](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/17ac0cfbf30c5c3eb07d760b81e44ea59cf592bb))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.40.0 (#125) ([f7f56df](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/f7f56dfd5454eaf3314e1d3890ef06a2f477f958))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.40.1 (#126) ([4f5b86f](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/4f5b86f736793c80c83894d6908282ee81128b90))
+- **deps**: update module github.com/onsi/gomega to v1.47.3 (#124) ([05e64ac](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/05e64ac895612babf6629778f4468857434cd7c9))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.40.2 (#127) ([565275d](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/565275d411f19b414324314c1e17e3e7fde17dde))
+- **deps**: update module github.com/prometheus/common to v0.75.0 (#129) ([9ab5502](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/9ab5502314c3b47cf2333c0ea68e9fe95b4265e4))
+- **deps**: update module github.com/onsi/gomega to v1.47.4 (#128) ([99de64b](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/99de64b3d810c41c2f0179c4c852dca8a8c2324c))
+- **deps**: update module github.com/onsi/gomega to v1.47.5 (#131) ([b8a8de0](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/b8a8de0e413b1328c4c2b5bdf76711b97c0473f9))
+- **deps**: update module github.com/onsi/ginkgo/v2 to v2.40.4 (#130) ([e3209a9](https://github.com/sebastiangaiser/blackbox-exporter-operator/commit/e3209a93e1fedbdfb63d7787526f8c4040833c49))
+
 ## [v0.3.1](https://github.com/sebastiangaiser/blackbox-exporter-operator/releases/tag/v0.3.1)
 
 [Compare to previous version](https://github.com/sebastiangaiser/blackbox-exporter-operator/compare/v0.3.0...v0.3.1)
