@@ -268,7 +268,7 @@ func convertRelabelConfig(rl monitoringv1alpha1.RelabelConfig) *promv1.RelabelCo
 		rc.TargetLabel = rl.TargetLabel
 	}
 	if rl.Regex != "" {
-		rc.Regex = rl.Regex
+		rc.Regex = &rl.Regex
 	}
 	if rl.Replacement != "" {
 		rc.Replacement = &rl.Replacement
