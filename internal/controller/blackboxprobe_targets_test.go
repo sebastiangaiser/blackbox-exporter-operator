@@ -198,7 +198,7 @@ func TestConvertRelabelConfig(t *testing.T) {
 		SourceLabels: []promv1.LabelName{"__tmp_prometheus_ingress_address", "__tmp_prometheus_job_name"},
 		Separator:    ptr.To(";"),
 		TargetLabel:  "instance",
-		Regex:        "(.*)",
+		Regex:        ptr.To("(.*)"),
 		Replacement:  ptr.To("$1"),
 		Action:       "replace",
 		Modulus:      8,
@@ -220,7 +220,7 @@ func TestConvertRelabelConfig_EmptyFieldsStayUnset(t *testing.T) {
 	if got.Replacement != nil {
 		t.Errorf("replacement: got %q, want nil", *got.Replacement)
 	}
-	if got.TargetLabel != "" || got.Regex != "" || got.Action != "" || got.Modulus != 0 {
+	if got.TargetLabel != "" || got.Regex != nil || got.Action != "" || got.Modulus != 0 {
 		t.Errorf("expected zero values, got %+v", got)
 	}
 }
